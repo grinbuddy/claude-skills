@@ -115,6 +115,45 @@ Copy `skills/tldr/SKILL.md` to:
 
 Then say `tldr`, "I'm lost" or "in plain English" in any project.
 
+## ask-me
+
+Turns everything that is waiting on you into pick-one questions, each with the
+model's recommendation listed first. For the point in a long session where
+the open items have piled up and you would rather tap answers than read
+paragraphs and compose replies.
+
+One phrase, `ask-me`, gets you:
+
+- **Everything that is yours, gathered** from the conversation and the
+  project's own open-item records: decisions, approvals, facts only you know,
+  and things only you can do. Anything the model can settle itself, it
+  settles, and says what it chose;
+- **A recommendation on every question**, first in the list and marked as
+  such, with the reason. Options are never presented as equal just to avoid
+  choosing;
+- **Consequences in the options**, so you can choose from the options alone:
+  what happens next, what it costs, what it risks;
+- **Ordered by what blocks the most**, with a count up front;
+- **A read-back afterwards**: each choice, whether it matched the
+  recommendation, what changes where it did not, recorded wherever the
+  project keeps decisions. Then the work carries on.
+
+Two guardrails: a step that is hard to undo or reaches other people (a
+production deploy, a message, a deletion) still needs your own typed words
+where the project asks for them, so a tap states intent and the skill then
+shows the exact line to type; and it will not ask you to answer a question
+that belongs to someone else. If nothing is waiting on you, it says so in one
+line and invents nothing.
+
+### Install
+
+Copy `skills/ask-me/SKILL.md` to:
+
+- macOS/Linux: `~/.claude/skills/ask-me/SKILL.md`
+- Windows: `%USERPROFILE%\.claude\skillssk-me\SKILL.md`
+
+Then say `ask-me`, or "walk me through the decisions", in any project.
+
 ---
 
 Built in the field, working with Claude. `sitrep` exists because a one-word morning catch-up turned out to be the
