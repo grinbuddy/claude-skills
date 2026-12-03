@@ -150,7 +150,7 @@ line and invents nothing.
 Copy `skills/ask-me/SKILL.md` to:
 
 - macOS/Linux: `~/.claude/skills/ask-me/SKILL.md`
-- Windows: `%USERPROFILE%\.claude\skillssk-me\SKILL.md`
+- Windows: `%USERPROFILE%\.claude\skills\ask-me\SKILL.md`
 
 Then say `ask-me`, or "walk me through the decisions", in any project.
 
